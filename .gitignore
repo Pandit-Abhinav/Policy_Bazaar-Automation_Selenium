@@ -1,0 +1,13 @@
+﻿/test-output/
+/target/
+desktop.ini
+/target/classes/META-INF/maven/com.hackath.insurance/policy-bazar-insurance-automation/pom.properties
+*.class
+logs/*.log
+reports/*.html
+screenshots/*.png
+test-output/*.xml
+/logs/*
+/screenshots/*
+/reports/*
+/target/*
